@@ -67,5 +67,9 @@ classDiagram
     CustomerSearchAction ..> CustomerSearchDBAccess
     OrderControlUtility ..> Customer
     CustomerSearchDBAccess ..> Customer
+
+    %% =========== 作業箇所の注釈 ============
+    note for CustomerSearchDBAccess "★作業②-1 クラス図を完成させる"
+    note for Customer "★作業②-2 クラス図を完成させる"
     
 ```
