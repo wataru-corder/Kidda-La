@@ -15,7 +15,7 @@ import model.Customer;
  */
 public class CustomerSearchDBAccess {
 
-	private final String URL = "jdbc:mysql://localhost:65534/KIDDA_LA";
+	private final String URL = "jdbc:mysql://localhost:3306/kidda-la";
 	private final String USER = "user1";
 	private final String PASSWORD = "pass1";
 
